@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Social Media Management HQ</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <h2>Social Media HQ</h2>
+                <p>Management Workspace</p>
+            </div>
+
+            <div class="workspace">
+
+                <label for="brand-switcher">
+                    Workspace
+                </label>
+
+                <select id="brand-switcher">
+
+                    <option value="">
+                        Select workspace
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- NAVIGATION -->
+
+            <nav class="navigation"
+                 aria-label="Main navigation">
+
+                <p class="nav-heading">Analytics</p>
+
+                <button class="nav-link active"
+                        data-page="overview"
+                        aria-current="page">
+                    Overview
+                </button>
+
+                <button class="nav-link"
+                        data-page="platforms">
+                    Platforms
+                </button>
+
+                <p class="nav-heading">
+                    Content Management
+                </p>
+
+                <button class="nav-link"
+                        data-page="content">
+                    Content Bank
+                </button>
+
+                <button class="nav-link"
+                        data-page="calendar">
+                    Content Calendar
+                </button>
+
+                <button class="nav-link"
+                        data-page="approvals">
+                    Approvals
+                </button>
+
+                <button class="nav-link"
+                        data-page="trends">
+                    Trending Topics
+                </button>
+
+                <p class="nav-heading">
+                    Management
+                </p>
+
+                <button class="nav-link"
+                        data-page="engagement">
+                    Engagement
+                </button>
+
+                <button class="nav-link"
+                        data-page="reports">
+                    Reports
+                </button>
+
+                <button class="nav-link"
+                        data-page="settings">
+                    Settings
+                </button>
+
+            </nav>
+
+            <div class="sidebar-footer">
+
+                <div class="connection-status">
+
+                    <span id="connection-dot"
+                          class="connection-dot disconnected">
+                    </span>
+
+                    <span id="connection-text">
+                        Database not connected
+                    </span>
+
+                </div>
+
+                <small>Version 1.0.0</small>
+
+            </div>
+
+        </aside>
+
+        <!-- MAIN WORKSPACE -->
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <button id="menu-toggle"
+                            class="icon-button mobile-menu"
+                            aria-label="Toggle navigation"
+                            aria-controls="sidebar"
+                            aria-expanded="false">
+                        ☰
+                    </button>
+
+                    <p class="breadcrumb">
+
+                        Workspace /
+
+                        <span id="breadcrumb">
+                            Overview
+                        </span>
+
+                    </p>
+
+                </div>
+
+                <div class="topbar-actions">
+
+                    <span id="workspace-name"
+                          class="workspace-name">
+                        No workspace selected
+                    </span>
+
+                    <div class="profile-avatar"
+                         id="profile-avatar"
+                         aria-label="User profile">
+                        —
+                    </div>
+
+                </div>
+
+            </header>
+
+            <section id="page-content"
+                     aria-live="polite">
+
+                <div class="empty-state">
+                    Loading workspace...
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- REUSABLE DIALOG -->
+
+    <dialog id="app-dialog"
+            class="app-dialog"
+            aria-labelledby="dialog-title">
+
+        <div class="dialog-header">
+
+            <h2 id="dialog-title"></h2>
+
+            <button id="dialog-close"
+                    class="icon-button"
+                    aria-label="Close dialog">
+                ×
+            </button>
+
+        </div>
+
+        <div id="dialog-content"
+             class="dialog-content">
+        </div>
+
+    </dialog>
+
+    <!-- NOTIFICATIONS -->
+
+    <div id="toast-container"
+         class="toast-container"
+         role="status"
+         aria-live="polite">
+    </div>
+
+    <!-- APPLICATION SCRIPTS -->
+
+    <script src="js/config.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/content.js"></script>
+    <script src="js/calendar.js"></script>
+    <script src="js/approvals.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
